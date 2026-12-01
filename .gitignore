@@ -3,3 +3,8 @@ node_modules/
 .DS_Store
 Thumbs.db
 out/
+
+# never commit personal documents into this public repo
+profile/
+private/
+*.private.md
